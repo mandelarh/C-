@@ -1,0 +1,5 @@
+GRADE SUMMARY:
+mandela (ID: 100): Score 9.00874e+08 -> dist
+wynton (ID: 35): Score 9.00123e+08 -> dist
+dianne (ID: 70): Score 9.00654e+08 -> dist
+Students average grade: 900550735.67
